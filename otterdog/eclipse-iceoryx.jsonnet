@@ -109,16 +109,18 @@ orgs.newOrg('technology.iceoryx', 'eclipse-iceoryx') {
       private_vulnerability_reporting_enabled: true,
     },
     orgs.newRepo('iceoryx-automotive-soa') {
+      archived: true,
       allow_merge_commit: true,
       allow_update_branch: false,
       delete_branch_on_merge: false,
-      description: "Example that shows how a service-oriented communication API can be implemented on top of iceoryx",
+      description: "Archived: Example that shows how a service-oriented communication API can be implemented on top of iceoryx",
       homepage: "",
       topics+: [
         "ara-com",
         "automotive",
         "autosar-adaptive",
-        "soa"
+        "soa",
+        "archived",
       ],
       web_commit_signoff_required: false,
       workflows+: {
